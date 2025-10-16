@@ -1,0 +1,48 @@
+/* src/App.css */
+body, html, #root { height: 100%; margin: 0; font-family: Arial, sans-serif; background: #f4f4f4; }
+.app { max-width: 1000px; margin: 20px auto; padding: 10px; }
+.app-header { display:flex; justify-content: space-between; align-items: center; margin-bottom: 14px; }
+.app-header h1 { margin: 0; }
+.app-header .nav button { margin-left: 8px; }
+
+.app-main { display: flex; gap: 20px; flex-wrap: wrap; align-items: flex-start; }
+
+/* Cards */
+.card { background: #fff; padding: 16px; border-radius: 8px; box-shadow: 0 4px 14px rgba(0,0,0,0.06); }
+.form-card { width: 420px; }
+.preview-card { width: 420px; }
+.history-card { width: 820px; }
+
+/* inputs */
+.input { padding: 8px; border: 1px solid #ddd; border-radius: 6px; }
+.item-row { display:flex; gap:8px; margin-bottom:8px; align-items:center; }
+.item-name { flex: 1; }
+.item-qty { width: 70px; }
+.item-price { width: 100px; }
+.tax-input { width: 80px; }
+
+/* buttons */
+.btn { padding: 8px 12px; border-radius:6px; border: none; background: #eee; cursor: pointer; }
+.btn-primary { background: #007AFF; color: white; }
+.btn-danger { background: #ff4d4f; color: white; }
+
+/* receipt layout */
+.print-area { width: 210mm; max-width: 600px; padding: 20px; margin: 0 auto; background: white; color: black; }
+.receipt-header { text-align: center; margin-bottom: 8px; }
+.receipt-header h2 { margin: 0; }
+.receipt-table { width: 100%; border-collapse: collapse; margin-top: 12px; }
+.receipt-table th, .receipt-table td { padding: 6px 4px; border-bottom: 1px dashed #ddd; font-size: 14px; }
+.totals { margin-top: 12px; text-align: right; }
+.totals div { display: flex; justify-content: flex-end; gap: 20px; padding: 4px 0; }
+.totals .grand { font-weight: 700; font-size: 18px; }
+
+/* history */
+.history-list { display:flex; flex-direction: column; gap: 8px; }
+.history-row { display:flex; justify-content:space-between; align-items:center; padding: 8px; border-bottom: 1px solid #f0f0f0; }
+
+/* PRINT CSS: only print area visible */
+@media print {
+  body * { visibility: hidden; }
+  .print-area, .print-area * { visibility: visible; }
+  .print-area { position: absolute; left: 0; top: 0; width: auto; }
+}
